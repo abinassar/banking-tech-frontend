@@ -8,9 +8,11 @@ import { MatToolbarModule } from '@angular/material/toolbar';
 import { MatTooltipModule } from '@angular/material/tooltip';
 import { RouterModule } from '@angular/router';
 import { LANGUAGE } from '@core/models';
-import { LanguageService } from '@core/services';
-import { TranslateModule } from '@ngx-translate/core';
+import { LanguageService, ToastService } from '@core/services';
+import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { TemplateSidenavComponent } from '@shared/components';
+import { CurrencyService } from './services';
+import { CryptoCurrency } from './models';
 
 @Component({
   selector: 'app-home',
@@ -30,12 +32,10 @@ import { TemplateSidenavComponent } from '@shared/components';
     TemplateSidenavComponent
   ]
 })
-export class HomeComponent implements OnInit {
+export class HomeComponent {
 
-  constructor(private languageService: LanguageService) { }
-
-  ngOnInit(): void {
-  }
+  constructor(private languageService: LanguageService
+  ) { }
 
   changeLang(spanish: boolean) {
     this.languageService

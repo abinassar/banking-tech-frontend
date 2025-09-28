@@ -11,7 +11,7 @@ import { Subscription } from 'rxjs';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'farmago-test';
+  title = 'banking-tech-test';
   currentMode: Mode = Mode.LIGHT;
   themeSubscriptor = this.themeService
                          .modeChanged$

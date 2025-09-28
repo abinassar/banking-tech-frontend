@@ -68,5 +68,7 @@
   "GETTING_WEATHER_INFO": "Getting weather information...",
   "GETTING_USERS": "Getting users...",
   "GETTING_USER_INFO": "Getting user information...",
-  "UPDATING_USER": "Updating user..."
+  "UPDATING_USER": "Updating user...",
+  "ERROR_GETTING_CURRENCIES": "Error getting currencies",
+  "GETTING_CRYPTO_CURRENCIES": "Getting crypto currencies..."
 }

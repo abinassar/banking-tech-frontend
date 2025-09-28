@@ -1,0 +1,46 @@
+
+.section-selected,
+.section-crypto {
+    color: #757575;
+    font-weight: bold;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.section-crypto:hover {
+    color: #2a2a2a;
+}
+
+.section-selected {
+    color: #2a2a2a;
+}
+
+.currencies-summary {
+    padding: 10px 15px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+}
+
+.currency-details {
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.currency-details:hover {
+    background-color: #d1d1d1;
+    transition: all 0.3s;
+}
+
+.currency-icon {
+    height: 1.5rem;
+    border-radius: 50%;
+}
+
+.positive-color {
+    color: #2EBD85;
+}
+
+.negative-color {
+    color: #F6465D;
+}

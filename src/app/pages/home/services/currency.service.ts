@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { HttpService } from '@core/services';
 import { map, Observable, tap } from 'rxjs';
-import { CryptoCurrencyRes } from '../models/crypto-currency';
+import { CryptoCurrency } from '../models/crypto-currency';
 import { environment } from '@environments/environment';
 import { LoadingMessages } from '@core/models';
 
@@ -12,15 +12,15 @@ export class CurrencyService {
 
   constructor(private http: HttpService) { }
 
-  getCryptoCurrencies(): Observable<CryptoCurrencyRes> {
+  getCryptoCurrencies(): Observable<CryptoCurrency[]> {
 
     return this.http
-               .get("/current.json",
+               .get("",
                     environment.cryptoCurrencyUrl,
                     null,
                     true,
                     true,
-                    LoadingMessages.GETTING_WEATHER_INFO)
+                    LoadingMessages.GETTING_CRYPTO_CURRENCIES)
                .pipe(map((response) => response),
                      tap(response => 
                         !environment.production 

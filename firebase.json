@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "public": "dist/farmago-test",
+    "public": "dist/banking-tech-test",
     "ignore": [
       "firebase.json",
       "**/.*",

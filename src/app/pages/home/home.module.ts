@@ -2,11 +2,24 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { HomeComponent } from './home.component';
 import { RouterModule, Routes } from '@angular/router';
+import { LandingComponent } from './views/landing/landing.component';
+import { CONFIG_ROUTES } from '@core/constants';
+import { LandingHeaderComponent } from './components/landing-header/landing-header.component';
 
 const routes: Routes = [
   {
     path: '',
     component: HomeComponent,
+    children: [
+      {
+        path: CONFIG_ROUTES.LANDING,
+        component: LandingComponent,
+      },
+      {
+        path: '**',
+        redirectTo: CONFIG_ROUTES.LANDING,
+      }      
+    ]
   },
   {
     path: '**',

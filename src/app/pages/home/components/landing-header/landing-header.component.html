@@ -1,0 +1,61 @@
+
+<div fxLayout="row"
+     fxLayout.lt-md="column"
+     class="w-100"
+     fxLayoutAlign="space-between center">
+
+     <div>
+        Este es el tituloo
+     </div>
+
+     <div class="currencies-summary">
+        
+        <div fxLayout="row"
+             fxLayoutGap="7px"
+             class="mb-10">
+
+            <span [ngClass]="{'section-selected': sectionSelected === 1,
+                              'section-crypto': sectionSelected !== 1}"
+                  (click)="sectionSelected = 1">
+                Popular
+            </span>
+            <span [ngClass]="{'section-selected': sectionSelected === 2,
+                              'section-crypto': sectionSelected !== 2}"
+                  (click)="sectionSelected = 2">
+                Nuevas Inclusiones
+            </span>
+            <span class="section-crypto">
+                Ver todas las monedas
+            </span>
+
+        </div>
+
+        <div *ngFor="let currency of currencies; let i=index">
+
+            <div fxLayout="row"
+                 fxLayoutGap="5px"
+                 class="currency-details">
+                <div fxFlex="calc(40% - 5px)"
+                     fxLayout="row"
+                     fxLayoutAlign="start center"
+                     fxLayoutGap="5px">
+                    <img src="{{currency.image}}"
+                         class="currency-icon">
+                    <span class="bold">{{currency.symbol.toUpperCase()}}</span>
+                    <span class="fs-0-7">{{currency.name}}</span>
+                </div>
+                <div fxFlex="calc(30% - 5px)">
+                    <span>{{currency.current_price}}</span>
+                    <span>$</span>
+                </div>
+                <span class="bold" 
+                      [ngClass]="{'positive-color': currency.price_change_percentage_24h > 0,
+                                  'negative-color': currency.price_change_percentage_24h < 0}"
+                      fxFlex>{{currency.price_change_percentage_24h}}%</span>
+            </div>
+
+        </div>
+
+     </div>
+
+</div>

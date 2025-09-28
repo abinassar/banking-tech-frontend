@@ -1,4 +1,4 @@
-export interface CryptoCurrencyRes {
+export interface CryptoCurrency {
   id: string;
   symbol: string;
   name: string;

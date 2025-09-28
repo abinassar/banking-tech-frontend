@@ -6,5 +6,6 @@ export const CONFIG_ROUTES = {
   HOME: 'home',
   USERS: 'users',
   WEATHER: 'weather',
+  LANDING: 'landing',
 };
 
