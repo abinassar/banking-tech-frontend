@@ -1,0 +1,53 @@
+
+:host::ng-deep {
+
+    .mat-option {
+        padding: 0 15px;
+    }
+}
+
+.mt-100 {
+  margin-top: 100px !important;
+}
+
+.qr-code {
+    border: 2px solid #919191;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 150px;
+    height: 150px;
+}
+
+.qr-code:hover {
+    background-color: #efefef;
+}
+
+.qr-code-paragraph {
+    text-align: justify;
+    line-height: 1.2;
+}
+
+.app-icon {
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 80px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.app-icon:hover {
+    background-color: #efefef;
+}
+
+.exchange-section-title {
+    font-size: 1.7rem;
+    line-height: 1.2;
+    font-weight: bold;
+}
+
+.dollar-value {
+    background-color: #ececec;
+    border-radius: 5px;
+    padding: 10px 15px;
+}

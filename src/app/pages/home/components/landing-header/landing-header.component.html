@@ -4,18 +4,42 @@
      class="w-100"
      fxLayoutAlign="space-between center">
 
-     <div class="header-title">
-        <span>
-            Seguro.
-        </span>
-        <br/>
-        <span>
-            Sencillo.
-        </span>
-        <br/>
-        <strong>
-            BankingTech
-        </strong>
+     <div fxLayout="column"
+          fxLayoutGap="15px">
+
+         <div class="header-title">
+            <span>
+                Seguro.
+            </span>
+            <br/>
+            <span>
+                Sencillo.
+            </span>
+            <br/>
+            <strong>
+                BankingTech
+            </strong>
+         </div>
+
+         <form [formGroup]="emailForm"
+               fxLayout="row"
+               fxLayoutGap="10px"
+               fxLayoutAlign="start center">
+
+            <template-input formControlName="email"
+                            [label]="'Correo o número de teléfono'"
+                            [fontSizeInput]="'11px'">
+
+            </template-input>
+
+            <button mat-raised-button
+                    color="primary"
+                    class="small-button">
+                Empezar
+            </button>
+
+         </form>
+
      </div>
 
      <div class="currencies-summary">

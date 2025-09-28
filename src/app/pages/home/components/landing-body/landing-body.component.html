@@ -1,0 +1,179 @@
+
+
+<div class="w-100">
+
+    <div fxLayout="row"
+         fxLayoutAlign="space-evenly center"
+         fxLayout.lt-md="column"
+         class="mt-100">
+
+         <div fxLayout="column"
+              fxLayoutAlign="center center"
+              fxLayoutGap="20px">
+
+            <h2 class="bold qr-code-paragraph">
+                Todas las opciones, un solo lugar.
+            </h2>
+
+            <div fxLayout="row"
+                 fxLayoutAlign="center center"
+                 fxLayoutGap="10px">
+
+                <div class="qr-code">
+                    <img src="assets/images/qr-code.png" 
+                         alt="landing-qr-code"
+                         width="150px">
+                </div>
+
+                <div fxLayout="column">
+                    <span>Escanealo y descarga la app</span>
+                    <strong>IOS, Android y PC</strong>
+                </div>
+            </div>
+
+            <div fxLayout="row"
+                 fxLayoutGap="20px"
+                 fxLayoutAlign="space-evenly center"
+                 class="w-100">
+
+                 <div fxLayout="column"
+                      fxLayoutAlign="center center"
+                      fxLayoutGap="5px"
+                      *ngFor="let app of appsIcons; let i=index"
+                      class="app-icon">
+                     <img src="{{app.iconPath}}"
+                          width="30px">
+                     <strong>{{app.appName}}</strong>
+                 </div>
+
+            </div>
+
+         </div>
+
+         <div>
+
+            <img src="assets/images/phone-01.png" 
+                 width="150px">
+            
+         </div>
+
+    </div>
+
+    <div fxLayout="row"
+         fxLayoutAlign="space-evenly center"
+         fxLayout.lt-md="column"
+         class="mt-100">
+
+          <div>
+               <img src="assets/images/wallet-01.png"
+                    width="250px">
+          </div>
+
+          <div fxLayout="column"
+               fxLayoutAlign="center center"
+               fxLayoutGap="20px"
+               fxFlex="250px">
+
+               <h2 class="exchange-section-title">
+                    Intercambia y arbitra con criptomonedas,
+                    genera ingresos!
+               </h2>
+
+               <p class="exchange-section-paragraph">
+                    Nuestro amplio sistema maneja alrededor de 300
+                    criptomonedas que te permiten diversificar tus
+                    inversiones de forma segura.
+               </p>
+
+          </div>
+
+    </div>
+
+
+    <div fxLayout="row"
+         fxLayoutAlign="space-evenly center"
+         fxLayout.lt-md="column"
+         class="mt-100">
+
+          <form [formGroup]="cryptoCalcForm"
+                fxLayout="column"
+                fxLayoutGap="15px">
+
+               <template-select
+                              formControlName="cryptoCurrencyValue"
+                              [fontSizeInput]="'10px'"
+                              [label]="'Selecciona una moneda'"
+                              (optionSelected)="selectedCrypto($event)">
+                    <mat-option
+                         *ngFor="let currency of currencies"
+                         [value]="currency">
+                         <strong>
+                              {{ currency.name }}
+                         </strong>
+                    </mat-option>
+               </template-select>
+
+               <div fxLayout="row"
+                    fxLayoutGap="10px"
+                    fxLayoutAlign="center center">
+                    
+                    <template-input formControlName="currencyQuantity"
+                                    [label]="'Cantidad de crypto'"
+                                    [fontSizeInput]="'10px'"
+                                    fxFlex="calc(100% - 50px)">
+     
+                    </template-input>
+
+                    <div fxFlex="calc(40px)">
+
+                         <img *ngIf="cryptoImage" 
+                              src="{{cryptoImage}}"
+                              width="30px"
+                              height="30px">
+                    </div>
+
+               </div>
+
+               <div fxLayout="row"
+                    fxLayoutGap="15px"
+                    fxLayoutAlign="center center">
+                    <strong>
+                         Valor en US Dólar ($)
+                    </strong>
+
+                    <ng-container *ngIf="dollarEquivalent !== 'N/A'; else elseTemplate">
+                         <strong class="dollar-value">
+                              {{dollarEquivalent | number:'1.2-2'}} $
+                         </strong>                         
+                    </ng-container>
+                    <ng-template #elseTemplate>
+                         <strong class="dollar-value">
+                              {{dollarEquivalent}}
+                         </strong>
+                    </ng-template>
+                    
+               </div>
+
+          </form>
+
+          <div fxLayout="column"
+               fxLayoutAlign="center center"
+               fxLayoutGap="20px"
+               fxFlex="250px">
+
+               <h2 class="exchange-section-title">
+                    Intercambia y arbitra con criptomonedas,
+                    genera ingresos!
+               </h2>
+
+               <p class="exchange-section-paragraph">
+                    Calcula el equivalente a dólar para
+                    tener una referencia clara de cuanto
+                    valen tus activos
+               </p>
+
+          </div>
+
+    </div>
+
+</div>

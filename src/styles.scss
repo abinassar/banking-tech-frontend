@@ -49,3 +49,22 @@ body {
 .mb-10 {
   margin-bottom: 10px;
 }
+
+.small-button {
+  height: 33px !important;
+  line-height: 24px !important;
+  margin-top: 2px !important;
+
+  .mat-icon {
+     width: 16px !important;
+     height: 16px !important;
+     line-height: 16px !important;
+  }
+  .material-icons {
+     font-size: 16px !important;
+  }
+}
+
+.text-justify {
+  text-align: justify !important;
+}

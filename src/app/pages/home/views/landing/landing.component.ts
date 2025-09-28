@@ -6,6 +6,7 @@ import { TranslateService } from '@ngx-translate/core';
 import { LanguageService, ToastService } from '@core/services';
 import { CurrencyService } from '../../services';
 import { CryptoCurrency } from '../../models';
+import { LandingBodyComponent } from '../../components';
 
 @Component({
   selector: 'app-landing',
@@ -16,7 +17,10 @@ import { CryptoCurrency } from '../../models';
     CommonModule,
     FlexLayoutModule
   ],
-  imports: [LandingHeaderComponent]
+  imports: [
+    LandingHeaderComponent,
+    LandingBodyComponent
+  ]
 })
 export class LandingComponent implements OnInit {
 

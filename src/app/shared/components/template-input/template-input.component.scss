@@ -1,0 +1,64 @@
+:host::ng-deep {
+
+  &.ng-touched.ng-invalid {
+
+    mat-form-field-label {
+      color: #b00020;
+    }
+
+    mat-form-field-suffix {
+      color: #b00020;
+    }
+
+    mat-form-field-ripple {
+      background: #b00020;
+      width: 100%;
+      transform: scaleX(1);
+      opacity: 1;
+    }
+
+    mat-form-field-outline-thick {
+      color: #b00020;
+      width: 100%;
+      transform: scaleX(1);
+      opacity: 1;
+    }
+
+  }
+
+  mat-form-field-wrapper {
+    padding-bottom: 0.5em;
+  }
+
+  mat-form-field {
+    width: 100% !important;
+  }
+
+}
+
+.template-input-field {
+  width: 100%;
+  font-size: 0.7rem !important;
+  
+  .template-input-error {
+    position: absolute;
+    bottom: -0.8rem;
+    font-size: 0.7rem;
+    color: #b00020;
+  }
+  
+  .template-input {
+    font-size: 0.7rem;
+  }
+  
+  .template-input-label {
+    font-size: 0.7rem;
+  }
+}  
+
+.template-input-error {
+  position: absolute;
+  bottom: -1.2rem;
+  font-size: 0.7rem;
+  color: #b00020;
+}

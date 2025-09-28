@@ -5,6 +5,7 @@ import { RouterModule, Routes } from '@angular/router';
 import { LandingComponent } from './views/landing/landing.component';
 import { CONFIG_ROUTES } from '@core/constants';
 import { LandingHeaderComponent } from './components/landing-header/landing-header.component';
+import { LandingBodyComponent } from './components/landing-body/landing-body.component';
 
 const routes: Routes = [
   {

@@ -1,0 +1,56 @@
+
+<div [ngStyle]="{'font-size': fontSizeInput}">
+
+  <mat-form-field [color]="ngControl.invalid 
+                           && ngControl.touched ? 'warn' : 'primary'" [appearance]="appearance"
+                  [hideRequiredMarker]="!requiredMarker"
+                  [ngClass]="{'template-input-field': smallInput === true}">
+      <mat-label>
+          {{label}}
+      </mat-label>
+      <input *ngIf="mask === ''"
+             (blur)="onTouch()" 
+             [readonly]="readOnly" 
+             [disabled]="disabled" 
+             [formControl]="inputControl"
+             [maxLength]="maxLength" 
+             [minLength]="minLength"
+             [min]="inputMin"
+             [max]="inputMax"
+             [type]="type"
+             [required]="required"
+             [step]="step"
+             [matTooltip]="showTooltip ? inputValue : ''"
+             (paste)="pasteEvent()"
+             matInput/>
+  
+      <input *ngIf="mask !== ''"
+             (blur)="onTouch()" 
+             [readonly]="readOnly" 
+             [disabled]="disabled" 
+             [formControl]="inputControl"
+             [maxLength]="maxLength" 
+             [minLength]="minLength"
+             [mask]="mask"
+             [required]="required"
+             [showMaskTyped]="true" 
+             [dropSpecialCharacters]="false"
+             matInput />
+  
+      <div *ngIf="hint !== ''"
+           class="input-hint">
+        <mat-hint>{{hint}}</mat-hint>
+      </div>
+
+      <div matSuffix>
+        <ng-content select="[suffix]">
+        </ng-content>
+      </div>
+      <div *ngIf="ngControl.touched" class="template-input-error">
+        <ng-content select="[error]"></ng-content>
+      </div>
+  
+  </mat-form-field>
+
+</div>
+

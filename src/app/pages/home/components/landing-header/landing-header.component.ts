@@ -2,6 +2,9 @@ import { CommonModule } from '@angular/common';
 import { Component, Input, OnInit, SimpleChanges } from '@angular/core';
 import { FlexLayoutModule } from '@angular/flex-layout';
 import { CryptoCurrency } from '../../models';
+import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
+import { TemplateInputComponent } from '@shared/components';
+import { MatButtonModule } from '@angular/material/button';
 
 @Component({
   selector: 'app-landing-header',
@@ -10,15 +13,21 @@ import { CryptoCurrency } from '../../models';
   standalone: true,
   imports: [
     CommonModule,
-    FlexLayoutModule
+    ReactiveFormsModule,
+    FlexLayoutModule,
+    TemplateInputComponent,
+    MatButtonModule
   ]
 })
 export class LandingHeaderComponent {
 
   @Input() currencies: CryptoCurrency[] = [];
   sectionSelected: number = 1;
+  emailForm: FormGroup = this.fb.group({
+    email: this.fb.control('')
+  });
 
-  constructor() { }
+  constructor(private fb: FormBuilder) { }
 
 
 }

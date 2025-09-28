@@ -1,0 +1,59 @@
+<div [ngStyle]="{ 'font-size': fontSizeInput }">
+  <mat-form-field
+    [appearance]="appearance"
+    [color]="ngControl.invalid && ngControl.touched ? 'warn' : 'primary'"
+    [hideRequiredMarker]="!requiredMarker"
+  >
+    <mat-label [class.label-big]="labelSize === 'big'">{{ label }}</mat-label>
+    <mat-select
+      (blur)="onTouch()"
+      (selectionChange)="onSelect($event)"
+      *ngIf="!multiple"
+      [disabled]="disabled"
+      [panelClass]="['template-select-panel', panelClass]"
+      [value]="value"
+      [required]="required"
+      [matTooltip]="showTooltip ? value : ''"
+    >
+      <mat-option *ngIf="showNoSelect" (click)="clearSelect()"
+        >Clear</mat-option
+      >
+      <mat-option
+        *ngFor="let option of options"
+        class="template-input-option"
+        [disabled]="option.disabled"
+        [value]="option.value"
+      >
+        {{ option.viewValue }}
+      </mat-option>
+    </mat-select>
+    <mat-select
+      (blur)="onTouch()"
+      (selectionChange)="onSelect($event)"
+      *ngIf="multiple"
+      [disabled]="disabled"
+      [panelClass]="['template-select-panel', panelClass]"
+      [value]="value"
+      [required]="required"
+      multiple
+    >
+      <mat-option
+        *ngFor="let option of options"
+        class="template-input-option"
+        [disabled]="option.disabled"
+        [value]="option.value"
+      >
+        {{ option.viewValue }}
+      </mat-option>
+    </mat-select>
+    <div *ngIf="hint !== ''" class="input-hint">
+      <mat-hint>{{ hint }}</mat-hint>
+    </div>
+    <div matSuffix>
+      <ng-content select="[suffix]"> </ng-content>
+    </div>
+    <div *ngIf="ngControl.touched" class="template-input-error">
+      <ng-content select="[error]"></ng-content>
+    </div>
+  </mat-form-field>
+</div>
