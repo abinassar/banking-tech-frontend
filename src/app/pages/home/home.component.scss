@@ -1,9 +1,9 @@
 :host::ng-deep {
-    // .mat-toolbar-row, .mat-toolbar-single-row,
-    // .mat-toolbar-multiple-rows {
-    //     height: 40px !important;
-    //     min-height: 40px;
-    // }
+    .mat-toolbar-row, .mat-toolbar-single-row,
+    .mat-toolbar-multiple-rows {
+        height: 40px !important;
+        min-height: 40px;
+    }
 
     .mat-form-field-wrapper {
         padding-bottom: 0px;

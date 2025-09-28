@@ -7,6 +7,7 @@ import { TemplateSelectComponent } from '@shared/components/template-select';
 import { CryptoCurrency } from '../../models';
 import { MatOptionModule } from '@angular/material/core';
 import { TemplateInputComponent } from '@shared/components';
+import { MatExpansionModule } from '@angular/material/expansion';
 
 @Component({
   selector: 'app-landing-body',
@@ -20,7 +21,8 @@ import { TemplateInputComponent } from '@shared/components';
     TemplateSelectComponent,
     MatSelectModule,
     MatOptionModule,
-    TemplateInputComponent
+    TemplateInputComponent,
+    MatExpansionModule
   ]
 })
 export class LandingBodyComponent {
@@ -50,6 +52,23 @@ export class LandingBodyComponent {
   });
 
   dollarEquivalent: number | string = 'N/A';
+  faqList: {
+    faqTitle: string,
+    faqResponse: string
+  }[] = [
+    {
+      faqTitle: '¿Qué es un exchange de criptomonedas?',
+      faqResponse: 'Los intercambios de criptomonedas son mercados digitales que permiten a los usuarios comprar y vender criptomonedas como Bitcoin, Ethereum y Tether. Binance tiene el mayor intercambio de criptomonedas en términos de volumen de trading.'
+    },
+    {
+      faqTitle: '¿Qué productos ofrece BankingTech?',
+      faqResponse: 'BankingTech es el exchange de criptomonedas líder en el mundo y atiende a 235 millones de usuarios registrados en más de 180 países. Con comisiones bajas y más de 300 criptomonedas para operar, BankingTech es el exchange preferido para operar con Bitcoin, Altcoins y otros activos virtuales.'
+    },
+    {
+      faqTitle: 'Cómo percibir ganancias de criptomonedas en BankingTech',
+      faqResponse: 'Los usuarios pueden ganar recompensas en más de 180 criptomonedas usando uno de los productos ofrecidos en Binance Earn. Nuestra plataforma ofrece docenas de activos digitales como Bitcoin, Ethereum y stablecoins.'
+    }
+  ]
 
   constructor(private fb: FormBuilder) { 
     this.cryptoCalcForm.get('currencyQuantity')?.disable();
