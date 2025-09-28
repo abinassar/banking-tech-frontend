@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, Input, OnInit, SimpleChanges } from '@angular/core';
 import { FlexLayoutModule } from '@angular/flex-layout';
 import { CryptoCurrency } from '../../models';
 
@@ -13,14 +13,12 @@ import { CryptoCurrency } from '../../models';
     FlexLayoutModule
   ]
 })
-export class LandingHeaderComponent implements OnInit {
+export class LandingHeaderComponent {
 
   @Input() currencies: CryptoCurrency[] = [];
   sectionSelected: number = 1;
 
   constructor() { }
 
-  ngOnInit(): void {
-  }
 
 }

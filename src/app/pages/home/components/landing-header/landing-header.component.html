@@ -4,8 +4,18 @@
      class="w-100"
      fxLayoutAlign="space-between center">
 
-     <div>
-        Este es el tituloo
+     <div class="header-title">
+        <span>
+            Seguro.
+        </span>
+        <br/>
+        <span>
+            Sencillo.
+        </span>
+        <br/>
+        <strong>
+            BankingTech
+        </strong>
      </div>
 
      <div class="currencies-summary">
@@ -30,12 +40,12 @@
 
         </div>
 
-        <div *ngFor="let currency of currencies; let i=index">
+        <div *ngFor="let currency of currencies | slice:0:5; let i=index">
 
             <div fxLayout="row"
                  fxLayoutGap="5px"
                  class="currency-details">
-                <div fxFlex="calc(40% - 5px)"
+                <div fxFlex="calc(45% - 5px)"
                      fxLayout="row"
                      fxLayoutAlign="start center"
                      fxLayoutGap="5px">
@@ -51,7 +61,7 @@
                 <span class="bold" 
                       [ngClass]="{'positive-color': currency.price_change_percentage_24h > 0,
                                   'negative-color': currency.price_change_percentage_24h < 0}"
-                      fxFlex>{{currency.price_change_percentage_24h}}%</span>
+                      fxFlex="calc(25% - 5px)">{{currency.price_change_percentage_24h}}%</span>
             </div>
 
         </div>
