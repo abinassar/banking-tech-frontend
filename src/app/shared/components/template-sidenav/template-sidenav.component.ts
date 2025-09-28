@@ -26,17 +26,13 @@ import { TranslateModule, TranslateService } from '@ngx-translate/core';
 export class TemplateSidenavComponent implements OnInit {
   @Input() menuItems: any[] = [
     {
-      path: 'dashboard',
+      path: 'landing',
       title: 'HOME',
       icon: 'dashboard',
       childrenLinks: [
         {
-          path: CONFIG_ROUTES.WEATHER,
-          title: this.translate.instant('WEATHER'),
-        },
-        {
-          path: CONFIG_ROUTES.USERS,
-          title: this.translate.instant('USERS'),
+          path: CONFIG_ROUTES.LANDING,
+          title: this.translate.instant('LANDING'),
         }
       ],
     }

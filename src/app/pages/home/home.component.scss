@@ -25,3 +25,14 @@
     position: relative;
     top: 5px;
 }
+
+.contact-button {
+  position: fixed;
+  bottom: 38px;  
+  right: 20px;   
+  z-index: 1000; 
+
+    .mat-icon {
+        color: white;
+    }
+}

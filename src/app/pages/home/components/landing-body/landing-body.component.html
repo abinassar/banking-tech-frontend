@@ -1,11 +1,14 @@
 
 
-<div class="w-100">
+<div class="w-100"
+     fxLayout="column"
+     fxLayoutGap.lt-md="40px">
 
     <div fxLayout="row"
          fxLayoutAlign="space-evenly center"
          fxLayout.lt-md="column"
-         class="mt-100">
+         fxLayoutGap.lt-md="20px"
+         class="mt-50">
 
          <div fxLayout="column"
               fxLayoutAlign="center center"
@@ -62,24 +65,28 @@
     <div fxLayout="row"
          fxLayoutAlign="space-evenly center"
          fxLayout.lt-md="column"
-         class="mt-100">
+         ngClass.gt-sm="mt-100">
 
-          <div>
-               <img src="assets/images/wallet-01.png"
+          <div fxFlexOrder.lt-md="2">
+               <img src="assets/images/crypto-exchange.png"
                     width="250px">
           </div>
 
           <div fxLayout="column"
                fxLayoutAlign="center center"
                fxLayoutGap="20px"
-               fxFlex="250px">
+               fxFlex.gt-sm="250px"
+               fxFlex.lt-md="150px"
+               ngClass.lt-md="responsive-width"
+               fxFlexOrder.lt-md="1">
 
                <h2 class="exchange-section-title">
                     Intercambia y arbitra con criptomonedas,
                     genera ingresos!
                </h2>
 
-               <p class="exchange-section-paragraph">
+               <p class="exchange-section-paragraph"
+                  ngClass.lt-md="mb-0">
                     Nuestro amplio sistema maneja alrededor de 300
                     criptomonedas que te permiten diversificar tus
                     inversiones de forma segura.
@@ -89,15 +96,16 @@
 
     </div>
 
-
     <div fxLayout="row"
          fxLayoutAlign="space-evenly center"
          fxLayout.lt-md="column"
-         class="mt-100">
+         fxLayoutGap.lt-md="20px"
+         ngClass.gt-sm="mt-100">
 
           <form [formGroup]="cryptoCalcForm"
                 fxLayout="column"
-                fxLayoutGap="15px">
+                fxLayoutGap="15px"
+                ngClass.lt-md="minus-mt-20px">
 
                <template-select
                               formControlName="cryptoCurrencyValue"
@@ -159,17 +167,19 @@
           <div fxLayout="column"
                fxLayoutAlign="center center"
                fxLayoutGap="20px"
-               fxFlex="250px">
+               fxFlex.gt-sm="250px"
+               fxFlex.lt-md="150px"
+               fxHide.lt-md="true"
+               ngClass.lt-md="responsive-width">
 
                <h2 class="exchange-section-title">
-                    Intercambia y arbitra con criptomonedas,
-                    genera ingresos!
+                    Cada cripto moneda cuenta!
                </h2>
 
                <p class="exchange-section-paragraph">
                     Calcula el equivalente a dólar para
                     tener una referencia clara de cuanto
-                    valen tus activos
+                    valen tus activos.
                </p>
 
           </div>
@@ -179,12 +189,15 @@
     <div fxLayout="row"
          fxLayoutAlign="space-evenly center"
          fxLayout.lt-md="column"
-         class="mt-100">
+         fxLayoutGap.lt-md="20px"
+         ngClass.gt-sm="mt-100">
 
           <div fxLayout="column"
                fxLayoutAlign="center center"
                fxLayoutGap="20px"
-               fxFlex="250px">
+               fxFlex.gt-sm="250px"
+               fxFlex.lt-md="150px"
+               ngClass.lt-md="responsive-width">
 
                <h2 class="exchange-section-title">
                     ¿Qué esperas?
@@ -200,7 +213,7 @@
           </div>
 
           <div>
-               <img src="assets/images/wallet-01.png"
+               <img src="assets/images/ex-landing-margin-image.png"
                     width="250px">
           </div>
 
@@ -209,17 +222,17 @@
     <div fxLayout="column"
          fxLayoutGap="20px"
          fxLayoutAlign="center center"
-         class="mt-100">
+         ngClass.gt-sm="mt-100">
 
          <h2 class="bold exchange-section-title">
                Preguntas Frecuentes
          </h2>
 
           <mat-accordion class="w-100">
-               <mat-expansion-panel *ngFor="let faq of faqList; let i=index">
+               <mat-expansion-panel *ngFor="let faq of faqList; let i=index"
+                                    class="mat-elevation-z0">
                     <mat-expansion-panel-header>
                          <mat-panel-title>
-
                               <strong>
                                    {{faq.faqTitle}}
                               </strong>

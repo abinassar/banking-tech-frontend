@@ -7,20 +7,21 @@ import { LanguageService, ToastService } from '@core/services';
 import { CurrencyService } from '../../services';
 import { CryptoCurrency } from '../../models';
 import { LandingBodyComponent, LandingFooterComponent } from '../../components';
+import { MatButtonModule } from '@angular/material/button';
+import { MatIconModule } from '@angular/material/icon';
+import { MatTooltipModule } from '@angular/material/tooltip';
 
 @Component({
   selector: 'app-landing',
   templateUrl: './landing.component.html',
   styleUrls: ['./landing.component.scss'],
   standalone: true,
-  providers: [
-    CommonModule,
-    FlexLayoutModule
-  ],
   imports: [
     LandingHeaderComponent,
     LandingBodyComponent,
-    LandingFooterComponent
+    LandingFooterComponent,
+    CommonModule,
+    FlexLayoutModule,
   ]
 })
 export class LandingComponent implements OnInit {

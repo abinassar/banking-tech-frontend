@@ -11,8 +11,7 @@ import { LANGUAGE } from '@core/models';
 import { LanguageService, ToastService } from '@core/services';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { TemplateSidenavComponent } from '@shared/components';
-import { CurrencyService } from './services';
-import { CryptoCurrency } from './models';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
   selector: 'app-home',
@@ -29,7 +28,8 @@ import { CryptoCurrency } from './models';
     MatTooltipModule,
     TranslateModule,
     RouterModule,
-    TemplateSidenavComponent
+    TemplateSidenavComponent,
+    MatIconModule,
   ]
 })
 export class HomeComponent {

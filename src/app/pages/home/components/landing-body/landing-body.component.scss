@@ -10,6 +10,14 @@
   margin-top: 100px !important;
 }
 
+.mt-50 {
+  margin-top: 50px !important;
+}
+
+.minus-mt-20px {
+    margin-top: -20px !important;
+}
+
 .qr-code {
     border: 2px solid #919191;
     border-radius: 5px;
@@ -50,4 +58,9 @@
     background-color: #ececec;
     border-radius: 5px;
     padding: 10px 15px;
+}
+
+.responsive-width {
+    width: 325px;
+    text-align: center;
 }

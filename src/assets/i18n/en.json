@@ -1,6 +1,6 @@
 {
   "DEFAULT": "Loading...",
-  "APP_NAME": "Weather app",
+  "APP_NAME": "BankingTech",
   "SIGN_OUT": "Sign Out",
   "SIGN_IN": "Sign In",
   "MENU": "Menu",
@@ -70,5 +70,6 @@
   "GETTING_USER_INFO": "Getting user information...",
   "UPDATING_USER": "Updating user...",
   "ERROR_GETTING_CURRENCIES": "Error getting currencies",
-  "GETTING_CRYPTO_CURRENCIES": "Getting crypto currencies..."
+  "GETTING_CRYPTO_CURRENCIES": "Getting crypto currencies...",
+  "LANDING": "Landing"
 }

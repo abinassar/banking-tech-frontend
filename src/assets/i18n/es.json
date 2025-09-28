@@ -1,6 +1,6 @@
 {
   "DEFAULT": "Cargando...",
-  "APP_NAME": "Clima app",
+  "APP_NAME": "BankingTech",
   "SIGN_OUT": "Cerrar Sesión",
   "SIGN_IN": "Iniciar Sesión",
   "MENU": "Menú",
@@ -70,5 +70,6 @@
   "GETTING_USER_INFO": "Obteniendo información de usuario...",
   "UPDATING_USER": "Actualizando usuario...",
   "ERROR_GETTING_CURRENCIES": "Error obteniendo monedas",
-  "GETTING_CRYPTO_CURRENCIES": "Obteniendo cripto monedas"
+  "GETTING_CRYPTO_CURRENCIES": "Obteniendo cripto monedas",
+  "LANDING": "Landing"
 }
