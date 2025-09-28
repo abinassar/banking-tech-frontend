@@ -6,7 +6,7 @@ import { TranslateService } from '@ngx-translate/core';
 import { LanguageService, ToastService } from '@core/services';
 import { CurrencyService } from '../../services';
 import { CryptoCurrency } from '../../models';
-import { LandingBodyComponent } from '../../components';
+import { LandingBodyComponent, LandingFooterComponent } from '../../components';
 
 @Component({
   selector: 'app-landing',
@@ -19,7 +19,8 @@ import { LandingBodyComponent } from '../../components';
   ],
   imports: [
     LandingHeaderComponent,
-    LandingBodyComponent
+    LandingBodyComponent,
+    LandingFooterComponent
   ]
 })
 export class LandingComponent implements OnInit {

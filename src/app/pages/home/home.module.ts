@@ -6,6 +6,7 @@ import { LandingComponent } from './views/landing/landing.component';
 import { CONFIG_ROUTES } from '@core/constants';
 import { LandingHeaderComponent } from './components/landing-header/landing-header.component';
 import { LandingBodyComponent } from './components/landing-body/landing-body.component';
+import { LandingFooterComponent } from './components/landing-footer/landing-footer.component';
 
 const routes: Routes = [
   {

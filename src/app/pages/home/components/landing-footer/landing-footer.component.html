@@ -1,0 +1,91 @@
+
+
+<div class="mt-100"
+     fxLayout="row"
+     fxLayoutGap="20px"
+     fxLayoutAlign="space-around start">
+
+    <div fxFlex="calc(33% - 20px)">
+        
+        <h3 class="bold">
+            Comunidad
+        </h3>
+
+        <div fxLayout="row wrap"
+             fxLayoutGap="10px"
+             class="pointer">
+
+            <img *ngFor="let icon of socialMediaIcons; let i=index"
+                 src="{{icon.path}}"
+                 width="25px"
+                 matTooltip="{{icon.name}}">
+
+        </div>
+        
+    </div>
+
+    <div fxFlex="calc(33% - 20px)"
+         fxLayout="column"
+         fxLayoutGap="10px">
+
+        <h3 class="bold">
+            Acerca de nosotros
+        </h3>
+
+        <div fxLayout="column"
+             fxLayoutGap="5px">
+
+            <span>
+                Quiénes Somos
+            </span>
+
+            <span>
+                Trabaja con Nosotros
+            </span>
+
+            <span>
+                Noticias
+            </span>
+
+            <span>
+                Anuncios
+            </span>
+
+        </div>
+
+    </div>
+
+    <div fxFlex="calc(33% - 20px)"
+         fxLayout="column"
+         fxLayoutGap="10px">
+
+        <h3 class="bold">
+            Servicios
+        </h3>
+
+        <div fxLayout="column"
+             fxLayoutGap="5px">
+
+            <span>
+                Descargar
+            </span>
+
+            <span>
+                Aplicación de Escritorio
+            </span>
+
+            <span>
+                Programa de Referidos
+            </span>
+
+            <span>
+                APIs
+            </span>
+
+        </div>
+
+    </div>
+
+
+
+</div>
