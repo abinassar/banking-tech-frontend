@@ -1,27 +1,95 @@
-# BankingTechTest
+# Banking Tech Test - Landing Page de Criptomonedas
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.13.
+Este es un proyecto **Landing Page** desarrollado en **Angular 14**, orientado a la presentación de una aplicación de criptomonedas.  
 
-## Development server
+El proyecto incluye integración con **Angular Material**, **Flex Layout** para diseño responsivo, soporte para **traducciones con ngx-translate**, y utilidades adicionales como **ngx-mask**, **ngx-spinner** y **ngx-skeleton-loader**.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+---
 
-## Code scaffolding
+## 🚀 Requisitos previos
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- [Node.js](https://nodejs.org/) (versión recomendada: >= 16.x)  
+- [Angular CLI](https://angular.io/cli) (versión 14.x)
 
-## Build
+---
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## ⚙️ Instalación
 
-## Running unit tests
+Clona el repositorio y dentro de la carpeta del proyecto ejecuta:
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+```bash
+npm install
+```
 
-## Running end-to-end tests
+Esto instalará todas las dependencias necesarias definidas en `package.json`.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+---
 
-## Further help
+## ▶️ Ejecución en desarrollo
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Para iniciar el servidor de desarrollo:
+
+```bash
+ng serve
+```
+
+o bien:
+
+```bash
+npm start
+```
+
+El proyecto se servirá por defecto en:
+
+```
+http://localhost:4200/
+```
+
+La aplicación se recargará automáticamente al modificar cualquier archivo fuente.
+
+---
+
+## 🏗️ Construcción
+
+Para generar una build optimizada para producción:
+
+```bash
+ng build
+```
+
+Los archivos compilados se almacenarán en el directorio `dist/`.
+
+---
+
+## 🧪 Pruebas
+
+Para ejecutar los tests unitarios:
+
+```bash
+ng test
+```
+
+---
+
+## 📦 Dependencias principales
+
+- **@angular/material** → Componentes UI de Angular Material.  
+- **@angular/flex-layout** → Sistema de diseño responsivo basado en Flexbox.  
+- **@ngx-translate/core** y **@ngx-translate/http-loader** → Soporte multi-idioma.  
+- **crypto-js** → Utilidades de encriptación.  
+- **ngx-mask** → Máscaras para inputs.  
+- **ngx-spinner** y **ngx-skeleton-loader** → Indicadores de carga.
+
+---
+
+## 📌 Consideraciones adicionales
+
+- El proyecto está configurado con **zone.js** y **rxjs 7.5**, asegurando compatibilidad con Angular 14.  
+- Los estilos de UI están basados en Angular Material y pueden extenderse según la personalización de la marca.  
+- Incluye soporte para JWT mediante `@auth0/angular-jwt`, lo que permite escalar hacia autenticación segura si es necesario.  
+
+---
+
+## 📄 Licencia
+
+Este proyecto es privado y se utiliza únicamente como **prueba técnica** y **landing page demostrativa**.
